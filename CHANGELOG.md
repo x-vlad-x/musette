@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Updated to SimpMusic 2.8.0
+
 ## 0.1.0 – first release
 
 The first public release, for the FuriPhone FLX1s with FuriOS. Musette is built

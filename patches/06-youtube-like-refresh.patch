@@ -7,16 +7,19 @@ Let front ends reload the current track rating when the active account
 changes during playback.
 
 diff --git a/composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/viewModel/SharedViewModel.kt b/composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/viewModel/SharedViewModel.kt
+index 101eba9e..57dadbd4 100644
 --- a/composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/viewModel/SharedViewModel.kt
 +++ b/composeApp/src/commonMain/kotlin/com/maxrave/simpmusic/viewModel/SharedViewModel.kt
-@@ -2104,6 +2104,10 @@
+@@ -2312,6 +2312,10 @@ class SharedViewModel(
+                 makeToast(getString(Res.string.added_to_queue))
+             }
          }
      }
-
+ 
 +    fun refreshYouTubeLikeStatus() {
 +        mediaPlayerHandler.nowPlaying.value?.mediaId?.takeIf { it.isNotBlank() }?.let(::getLikeStatus)
 +    }
 +
      fun addToYouTubeLiked() {
-         viewModelScope.launch {
-             val videoId = mediaPlayerHandler.nowPlaying.first()?.mediaId
+         val videoId = mediaPlayerHandler.nowPlaying.value?.mediaId
+         if (videoId.isNullOrEmpty() || videoId in _youTubeLikingVideoIds.value) return
