@@ -8,7 +8,7 @@ These modules are built from [SimpMusic](https://github.com/maxrave-dev/SimpMusi
 revision in `upstream.env`, with the patches in `patches/`. Copyright maxrave-dev and
 SimpMusic contributors, GNU General Public License, version 3:
 
-`aiService-jvm.jar`, `autoEqService-jvm.jar`, `common-jvm.jar`, `composeApp-jvm.jar`, `data-jvm.jar`, `discord-jvm.jar`, `domain-jvm.jar`, `kizzy-jvm.jar`, `kotlinYtmusicScraper-jvm.jar`, `ktorExt-jvm.jar`, `lastfm-empty-jvm.jar`, `listenTogether-jvm.jar`, `loginSync-jvm.jar`, `lyricsService-jvm.jar`, `media-jvm-ui.jar`, `media-jvm.jar`, `spotify-jvm.jar`
+`aiService-jvm.jar`, `autoEqService-jvm.jar`, `common-jvm.jar`, `composeApp-jvm.jar`, `data-jvm.jar`, `discord-jvm.jar`, `domain-jvm.jar`, `kizzy-jvm.jar`, `kotlinYtmusicScraper-jvm.jar`, `ktorExt-jvm.jar`, `lastfm-empty-jvm.jar`, `listenTogether-jvm.jar`, `listenbrainz-jvm.jar`, `loginSync-jvm.jar`, `lyricsService-jvm.jar`, `media-jvm-ui.jar`, `media-jvm.jar`, `spotify-jvm.jar`
 
 `gtkApp-jvm.jar` is Musette's own interface (GPL-3.0-or-later).
 
@@ -33,11 +33,11 @@ The Flatpak also contains libraries built from source by
 | `androidx.annotation:annotation-jvm:1.9.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/annotation#1.9.1) |
 | `androidx.arch.core:core-common:2.2.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/arch-core#2.2.0) |
 | `androidx.collection:collection-jvm:1.7.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/collection#1.7.0) |
-| `androidx.compose.runtime:runtime-annotation-jvm:1.13.0-rc01` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0-rc01) |
-| `androidx.compose.runtime:runtime-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0-rc01) |
-| `androidx.compose.runtime:runtime-retain-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0-rc01) |
-| `androidx.compose.runtime:runtime-saveable-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0-rc01) |
-| `androidx.compose.ui:ui-tooling-preview-jvmstubs:1.12.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-ui#1.12.1) |
+| `androidx.compose.runtime:runtime-annotation-jvm:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0) |
+| `androidx.compose.runtime:runtime-desktop:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0) |
+| `androidx.compose.runtime:runtime-retain-desktop:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0) |
+| `androidx.compose.runtime:runtime-saveable-desktop:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-runtime#1.13.0) |
+| `androidx.compose.ui:ui-tooling-preview-jvmstubs:1.13.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/compose-ui#1.13.0) |
 | `androidx.datastore:datastore-core-jvm:1.3.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/datastore#1.3.0) |
 | `androidx.datastore:datastore-core-okio-jvm:1.3.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/datastore#1.3.0) |
 | `androidx.datastore:datastore-jvm:1.3.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/datastore#1.3.0) |
@@ -67,9 +67,9 @@ The Flatpak also contains libraries built from source by
 | `androidx.sqlite:sqlite-jvm:2.7.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/sqlite#2.7.1) |
 | `androidx.window:window-core-jvm:1.5.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://developer.android.com/jetpack/androidx/releases/window#1.5.0) |
 | `ch.randelshofer:fastdoubleparser:2.0.1` | [MIT License](https://github.com/wrandelshofer/FastDoubleParser/blob/9a3ccae38254c9bf84b5e6a218a47675bf80ed9f/LICENSE) | [project](https://github.com/wrandelshofer/FastDoubleParser) |
-| `co.touchlab:kermit-core-jvm:2.2.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
-| `co.touchlab:kermit-io-jvm:2.2.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
-| `co.touchlab:kermit-jvm:2.2.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
+| `co.touchlab:kermit-core-jvm:2.2.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
+| `co.touchlab:kermit-io-jvm:2.2.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
+| `co.touchlab:kermit-jvm:2.2.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Kermit) |
 | `co.touchlab:stately-concurrency-jvm:2.1.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Stately) |
 | `co.touchlab:stately-concurrent-collections-jvm:2.1.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Stately) |
 | `co.touchlab:stately-strict-jvm:2.1.0` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/touchlab/Stately) |
@@ -82,11 +82,11 @@ The Flatpak also contains libraries built from source by
 | `com.github.evermind-zz:hlsdownloader:1.0.0` | [GNU General Public License v3.0](https://api.github.com/licenses/gpl-3.0) | [project](https://github.com/evermind-zz/HlsDownloader) |
 | `com.github.hypfvieh:dbus-java-core:5.0.0` | [MIT License](https://github.com/hypfvieh/dbus-java/blob/master/LICENSE) | [project](https://github.com/hypfvieh/dbus-java) |
 | `com.github.hypfvieh:dbus-java-transport-native-unixsocket:5.0.0` | [MIT License](https://github.com/hypfvieh/dbus-java/blob/master/LICENSE) | [project](https://github.com/hypfvieh/dbus-java) |
-| `com.github.maxrave-dev:BravePipeExtractor:991b158fee` | [GNU GENERAL PUBLIC LICENSE, Version 3](https://www.gnu.org/licenses/gpl-3.0.txt) | [project](https://github.com/TeamNewPipe/NewPipeExtractor) |
-| `com.github.maxrave-dev:PipePipeExtractor:bba8d84453` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
-| `com.github.maxrave-dev.PipePipeExtractor:PipePipeExtractor:bba8d84453` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
-| `com.github.maxrave-dev.PipePipeExtractor:extractor:bba8d84453` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
-| `com.github.maxrave-dev.PipePipeExtractor:timeago-parser:bba8d84453` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
+| `com.github.maxrave-dev:BravePipeExtractor:405cae1209` | [GNU GENERAL PUBLIC LICENSE, Version 3](https://www.gnu.org/licenses/gpl-3.0.txt) | [project](https://github.com/TeamNewPipe/NewPipeExtractor) |
+| `com.github.maxrave-dev:PipePipeExtractor:78e6f0d162` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
+| `com.github.maxrave-dev.PipePipeExtractor:PipePipeExtractor:78e6f0d162` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
+| `com.github.maxrave-dev.PipePipeExtractor:extractor:78e6f0d162` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
+| `com.github.maxrave-dev.PipePipeExtractor:timeago-parser:78e6f0d162` | [GNU General Public License v3.0](https://github.com/maxrave-dev/PipePipeExtractor/blob/main/LICENSE) | [project](https://github.com/maxrave-dev/PipePipeExtractor) |
 | `com.github.spotbugs:spotbugs-annotations:4.10.2` | [GNU LESSER GENERAL PUBLIC LICENSE, Version 2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.en.html) | [project](https://spotbugs.github.io/) |
 | `com.google.code.findbugs:jsr305:3.0.2` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](http://findbugs.sourceforge.net/) |
 | `com.google.protobuf:protobuf-javalite:4.36.2` | [BSD-3-Clause](https://opensource.org/licenses/BSD-3-Clause) | [project](https://developers.google.com/protocol-buffers/) |
@@ -126,27 +126,27 @@ The Flatpak also contains libraries built from source by
 | `dev.chrisbanes.haze:haze-utils-jvm:2.0.1` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/chrisbanes/haze/) |
 | `dev.drewhamilton.poko:poko-annotations-jvm:0.23.1` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/drewhamilton/Poko) |
 | `dev.nucleusframework:composenativetray-jvm:2.1.7` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/ComposeNativeTray) |
-| `dev.nucleusframework:nucleus.core-runtime:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.core-runtime:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
 | `dev.nucleusframework:nucleus.darkmode-detector:2.5.5` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
-| `dev.nucleusframework:nucleus.freedesktop-icons:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
-| `dev.nucleusframework:nucleus.notification-common:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
-| `dev.nucleusframework:nucleus.notification-linux:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
-| `dev.nucleusframework:nucleus.notification-macos:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
-| `dev.nucleusframework:nucleus.notification-windows:2.5.18` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.freedesktop-icons:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.notification-common:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.notification-linux:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.notification-macos:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
+| `dev.nucleusframework:nucleus.notification-windows:3.0.6` | [MIT License](https://opensource.org/licenses/MIT) | [project](https://github.com/NucleusFramework/Nucleus) |
 | `dev.turingcomplete:kotlin-onetimepassword:3.0.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0) | [project](https://github.com/marcelkliemannel/kotlin-onetimepassword) |
-| `io.coil-kt.coil3:coil-compose-core-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
-| `io.coil-kt.coil3:coil-compose-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
-| `io.coil-kt.coil3:coil-core-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
-| `io.coil-kt.coil3:coil-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
-| `io.coil-kt.coil3:coil-network-core-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
-| `io.coil-kt.coil3:coil-network-okhttp-jvm:3.6.3` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-compose-core-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-compose-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-core-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-network-core-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
+| `io.coil-kt.coil3:coil-network-okhttp-jvm:3.7.0` | [The Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/coil-kt/coil) |
 | `io.github.dokar3:quickjs-kt-jvm:1.0.15` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/dokar3/quickjs-kt) |
 | `io.github.jwharm.cairobindings:cairo:1.18.4.3` | [GNU Lesser General Public License, version 2.1](https://www.gnu.org/licenses/lgpl-2.1.txt) | [project](https://github.com/jwharm/cairo-java-bindings/) |
 | `io.github.kyant0:backdrop-desktop:2.0.1` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Kyant0/AndroidLiquidGlass) |
 | `io.github.kyant0:shapes-desktop:1.2.1` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Kyant0/Shapes) |
 | `io.github.pdvrieze.xmlutil:core-jvmcommon:0.91.3` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/pdvrieze/xmlutil) |
 | `io.github.pdvrieze.xmlutil:serialization-jvm:0.91.3` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/pdvrieze/xmlutil) |
-| `io.heapy.kotaml:kotaml-jvm:0.113.0` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Heapy/kotaml) |
+| `io.heapy.kotaml:kotaml-jvm:0.114.0` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Heapy/kotaml) |
 | `io.insert-koin:koin-compose-jvm:4.2.2` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://insert-koin.io/) |
 | `io.insert-koin:koin-compose-viewmodel-jvm:4.2.2` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://insert-koin.io/) |
 | `io.insert-koin:koin-core-jvm:4.2.2` | [The Apache Software License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://insert-koin.io/) |
@@ -177,7 +177,7 @@ The Flatpak also contains libraries built from source by
 | `io.ktor:ktor-utils-jvm:3.6.2` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/ktorio/ktor) |
 | `io.ktor:ktor-websocket-serialization-jvm:3.6.2` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/ktorio/ktor) |
 | `io.ktor:ktor-websockets-jvm:3.6.2` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/ktorio/ktor) |
-| `io.sentry:sentry:8.66.0` | [MIT](http://www.opensource.org/licenses/mit-license.php) | [project](https://github.com/getsentry/sentry-java) |
+| `io.sentry:sentry:8.68.0` | [MIT](http://www.opensource.org/licenses/mit-license.php) | [project](https://github.com/getsentry/sentry-java) |
 | `it.krzeminski:snakeyaml-engine-kmp-jvm:5.0.0` | [Apache-2.0](https://opensource.org/licenses/Apache-2.0) | [project](https://github.com/krzema12/snakeyaml-engine-kmp/) |
 | `net.java.dev.jna:jna:5.19.1` | [LGPL-2.1-or-later](https://www.gnu.org/licenses/old-licenses/lgpl-2.1); [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/java-native-access/jna) |
 | `net.java.dev.jna:jna-platform:5.19.1` | [LGPL-2.1-or-later](https://www.gnu.org/licenses/old-licenses/lgpl-2.1); [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/java-native-access/jna) |
@@ -209,33 +209,33 @@ The Flatpak also contains libraries built from source by
 | `org.jetbrains.androidx.navigationevent:navigationevent-compose-desktop:1.1.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
 | `org.jetbrains.androidx.savedstate:savedstate-compose-desktop:1.3.6` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-jb) |
 | `org.jetbrains.androidx.window:window-core-desktop:1.5.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-jb) |
-| `org.jetbrains.compose.animation:animation-core-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.animation:animation-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.components:components-resources-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.desktop:desktop-jvm:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.foundation:foundation-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.foundation:foundation-layout-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.material:material-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.material:material-ripple-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.material3:material3-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.material3:material3-ripple-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.animation:animation-core-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.animation:animation-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.components:components-resources-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.desktop:desktop-jvm:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.foundation:foundation-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.foundation:foundation-layout-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.material:material-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.material:material-ripple-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.material3:material3-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.material3:material3-ripple-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
 | `org.jetbrains.compose.material3.adaptive:adaptive-desktop:1.4.0-alpha01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.runtime:runtime-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.runtime:runtime-saveable-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-backhandler-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-geometry-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-graphics-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-skiko-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-text-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-tooling-preview-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-unit-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.compose.ui:ui-util-desktop:1.13.0-rc01` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
-| `org.jetbrains.kotlin:kotlin-reflect:2.4.21` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
-| `org.jetbrains.kotlin:kotlin-stdlib:2.4.21` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
+| `org.jetbrains.compose.runtime:runtime-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.runtime:runtime-saveable-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-backhandler-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-geometry-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-graphics-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-skiko-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-text-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-tooling-preview-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-unit-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.compose.ui:ui-util-desktop:1.13.0` | [The Apache Software License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/JetBrains/compose-multiplatform) |
+| `org.jetbrains.kotlin:kotlin-reflect:2.5.0` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
+| `org.jetbrains.kotlin:kotlin-stdlib:2.5.0` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
 | `org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.9.0` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
 | `org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.0` | [The Apache License, Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
-| `org.jetbrains.kotlin:kotlin-test:2.4.21` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
+| `org.jetbrains.kotlin:kotlin-test:2.5.0` | [Apache-2.0](http://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://kotlinlang.org/) |
 | `org.jetbrains.kotlinx:atomicfu-jvm:0.33.0` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Kotlin/kotlinx.atomicfu) |
 | `org.jetbrains.kotlinx:kotlinx-collections-immutable-jvm:0.5.2` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Kotlin/kotlinx.collections.immutable) |
 | `org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0` | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0.txt) | [project](https://github.com/Kotlin/kotlinx.coroutines) |
