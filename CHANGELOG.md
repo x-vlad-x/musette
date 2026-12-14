@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.1 – 2026-12-14
+
 - Updated to SimpMusic 2.8.0
 
 ## 0.1.0 – first release

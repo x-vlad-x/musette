@@ -1,7 +1,7 @@
-# Musette 0.1.0
+# Musette 0.1.1
 
-The first release of Musette, an unofficial YouTube Music player for Linux phones with a native
-GTK4 and libadwaita interface for Phosh. It is built on SimpMusic 2.7.0 and made for the
+An update of Musette, an unofficial YouTube Music player for Linux phones with a native
+GTK4 and libadwaita interface for Phosh. It is built on SimpMusic 2.8.0 and made for the
 FuriPhone FLX1s with FuriOS.
 
 ## Install
@@ -28,13 +28,17 @@ Updates then come with `sudo apt upgrade` or `flatpak update`. The
 
 | Your system | File (ARM64) |
 | --- | --- |
-| FuriOS, Mobian and other Debian-based systems (Debian 13 or newer) | `musette_0.1.0-1_arm64.deb` |
-| Any Phosh system with Flatpak | `Musette-0.1.0-aarch64.flatpak` |
+| FuriOS, Mobian and other Debian-based systems (Debian 13 or newer) | `musette_0.1.1-1_arm64.deb` |
+| Any Phosh system with Flatpak | `Musette-0.1.1-aarch64.flatpak` |
 
 ```sh
-sudo apt install ./musette_0.1.0-1_arm64.deb              # DEB
-flatpak install --user ./Musette-0.1.0-aarch64.flatpak    # Flatpak
+sudo apt install ./musette_0.1.1-1_arm64.deb              # DEB
+flatpak install --user ./Musette-0.1.1-aarch64.flatpak    # Flatpak
 ```
+
+## What's new
+
+- Updated to SimpMusic 2.8.0.
 
 ## What's in it
 
@@ -61,17 +65,17 @@ flatpak install --user ./Musette-0.1.0-aarch64.flatpak    # Flatpak
 
 ## Tested
 
-On the FuriPhone FLX1s with FuriOS 14, without signing in, in a separate profile: both the DEB
-and the Flatpak install, start, load Home, open an album and play it. The DEB passes lintian.
+On the FuriPhone FLX1s with FuriOS 14, without signing in, in a separate profile, on SimpMusic
+2.8.0: Home loads and continues, an album opens and plays. The DEB passes lintian.
 
 ## Sources and licenses
 
-Musette is licensed under the GNU General Public License, version 3. `musette-0.1.0-sources.tar.gz`
+Musette is licensed under the GNU General Public License, version 3. `musette-0.1.1-sources.tar.gz`
 is this project at the release commit. The complete corresponding source of everything in the
 packages (SimpMusic and its core, the Java runtime, the Java libraries, and libmpv with the
-libraries built into the Flatpak) is `musette-0.1.0-corresponding-sources.tar.part*`;
+libraries built into the Flatpak) is `musette-0.1.1-corresponding-sources.tar.part*`;
 `SOURCES.md` explains how to join the parts. The licences of the Java libraries are listed in
-[THIRD-PARTY.md](https://github.com/x-vlad-x/musette/blob/v0.1.0/THIRD-PARTY.md).
+[THIRD-PARTY.md](https://github.com/x-vlad-x/musette/blob/v0.1.1/THIRD-PARTY.md).
 
 Musette is independent of SimpMusic and Google. YouTube and YouTube Music are trademarks of
 Google LLC.
